@@ -30,16 +30,21 @@ Container Registry | – | Azure Container Registry (ACR)
 6. Approval gate → deploy to “production” namespace.
 
 ## 6. Protocols & Communication
-### REST API
+### 6.1 REST API
+Public endpoints for client-facing scenarios (user signup, catalog queries, order placement)
+JSON payloads with validation using data annotations
+OpenAPI (Swagger) for interactive docs and client-generator support
 
-Public endpoints (e.g., user signup, catalog queries)
+### 6.2 gRPC
+High-performance, strongly-typed calls between internal microservices
+Protobuf contracts for schema versioning and backward compatibility
+Bi-directional streaming for real-time workflows (e.g., inventory updates)
 
-JSON payloads and OpenAPI spec
-
-### gRPC
-
-High-performance, tightly-typed calls between microservices
-
-Protobuf contracts for versioning
-
-
+### 6.3 Messaging
+Asynchronous event-driven exchanges to decouple services
+Brokers: RabbitMQ (on-prem or containerized) or Azure Service Bus
+Messaging patterns:
+Point-to-point (queues) for command handling
+Publish-subscribe (topics) for integration events and fan-out
+Payload formats: JSON for human readability or Avro/Protobuf for compact, schema-driven messages
+Idempotency and dead-letter handling to ensure reliable delivery
