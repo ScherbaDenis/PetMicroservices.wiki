@@ -15,11 +15,11 @@ Build a simple prototype using C#/.NET that showcases microservices talking to e
 
 ## 4. Service Technologies
 
-Messaging | RabbitMQ | Azure Service Bus
-Distributed Cache | Redis | Azure Cache for Redis
-Search & Analytics | Elasticsearch | Azure Cognitive Search
-Log Aggregation | Kibana + Graylog | Azure Monitor Logs + Insights
-Container Registry | – | Azure Container Registry (ACR)
+1. Messaging | RabbitMQ | Azure Service Bus
+2. Distributed Cache | Redis | Azure Cache for Redis
+3. Search & Analytics | Elasticsearch | Azure Cognitive Search
+4. Log Aggregation | Kibana + Graylog | Azure Monitor Logs + Insights
+5. Container Registry | – | Azure Container Registry (ACR)
 
 ## 5. CI/CD Pipeline
 1. Source in GitHub.
